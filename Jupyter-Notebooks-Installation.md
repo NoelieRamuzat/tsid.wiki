@@ -20,7 +20,7 @@ OR
 
  2) Configure a specific environment with [virtualenv](https://virtualenv.pypa.io/en/stable/):
 
-    * In the directory containing the jupyter notebook download the _virtualenv_ source, extract and install it:
+    * In the directory containing the jupyter notebooks, download the _virtualenv_ source, extract and install it:
 
        ```
        curl --location --output virtualenv-master.tar.gz https://github.com/pypa/virtualenv/tarball/master
@@ -39,7 +39,7 @@ OR
            pip install jupyter numpy matplotlib
 
 
-3) Source your terminal with the use of this [script](http://robotpkg.openrobots.org/install.html) to setup your environment variables to find _openrobots_ installation
+3) Source your terminal with the use of this [script](https://wiki.laas.fr/robots/Pyrene/setup-opt-robotpkg) to setup your environment variables to find the _openrobots_ installation
 
 4) Make sure you have placed the _plot_utils.py_ in the same directory than the jupyter notebooks
 
