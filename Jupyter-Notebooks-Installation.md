@@ -1,6 +1,6 @@
 ## Installation process to run the Jupyter Notebooks
 
-To be able to execute the jupyter notebooks located in the tsid/exercizes/notebooks you should follow these steps.
+To be able to execute the jupyter notebooks located in the _tsid/exercizes/notebooks_ you should follow these steps.
 
 
 
