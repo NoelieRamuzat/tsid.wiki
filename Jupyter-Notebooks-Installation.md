@@ -41,7 +41,7 @@ OR
 
 3) Source your terminal with the use of this [script](https://wiki.laas.fr/robots/Pyrene/setup-opt-robotpkg) to setup your environment variables to find the _openrobots_ installation
 
-4) Make sure you have placed the _plot_utils.py_ in the same directory than the jupyter notebooks
+4) Make sure you have placed the _plot_utils.py_ in the parent directory of the jupyter notebooks 
 
 5) Start the notebook with the command:
 
