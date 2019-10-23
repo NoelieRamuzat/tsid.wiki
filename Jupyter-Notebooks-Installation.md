@@ -10,8 +10,6 @@ To be able to execute the jupyter notebooks located in the _tsid/exercizes/noteb
 
        sudo apt-get install robotpkg-py27-qt4-gepetto-viewer-corba
 
-       sudo apt-get install robotpkg-omniorbpy=3.1r3
-
 ### Alternative to install jupyter
 
  2) Use `pip install jupyter` (but be carefull it may broke your environment)
